@@ -8,6 +8,10 @@ session_unset();
 session_destroy();
 
 // Arahkan kembali ke halaman login
+<<<<<<< HEAD
 header("Location: index.php");
+=======
+header("Location: auth.php");
+>>>>>>> origin/main
 exit();
 ?>

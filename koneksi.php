@@ -3,12 +3,17 @@
 $host = "localhost";
 $username = "root";
 $password = "";
+<<<<<<< HEAD
 $database = "praktikum_crud";
+=======
+$database = "praktikum_login";
+>>>>>>> origin/main
 
 $conn = new mysqli($host, $username, $password, $database);
 
 if ($conn->connect_error) {
     die("Koneksi gagal: " . $conn->connect_error);
+<<<<<<< HEAD
 }
 
 // Pastikan tabel users ada agar login dan registrasi bisa berjalan
@@ -40,3 +45,6 @@ if ($stmtAdmin->num_rows === 0) {
 }
 
 $stmtAdmin->close();
+=======
+}
+>>>>>>> origin/main
